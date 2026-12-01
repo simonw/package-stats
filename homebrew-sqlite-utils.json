@@ -39,6 +39,7 @@
     "stable": {
       "rebuild": 1,
       "root_url": "https://ghcr.io/v2/homebrew/core",
+      "manifest_sha256": "30056c1265f9413c32bb8a5ef0ea3a06d89525555705991921cccddbe11b880e",
       "files": {
         "all": {
           "cellar": ":any_skip_relocation",
@@ -86,10 +87,10 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "698dc10c47a6a6f666d912aff0b5f57b1a886e8b",
+  "tap_git_head": "806fe00d7debb73356a1990de8f0b438b3140f91",
   "ruby_source_path": "Formula/s/sqlite-utils.rb",
   "ruby_source_checksum": {
-    "sha256": "a230294c777864c980e8f96cd0c2b4fe6e79475651aa2ca0fedf21fe4a196ab7"
+    "sha256": "36ea461adf9aac80518e80332a03c043cc1d631b327886d61a28ac1b3d1e2e21"
   },
   "variations": {},
   "executables": [
@@ -98,25 +99,25 @@
   "analytics": {
     "install": {
       "30d": {
-        "sqlite-utils": 73
+        "sqlite-utils": 55
       },
       "90d": {
-        "sqlite-utils": 465
+        "sqlite-utils": 170
       },
       "365d": {
-        "sqlite-utils": 2135,
+        "sqlite-utils": 1881,
         "sqlite-utils --HEAD": 2
       }
     },
     "install_on_request": {
       "30d": {
-        "sqlite-utils": 73
+        "sqlite-utils": 54
       },
       "90d": {
-        "sqlite-utils": 464
+        "sqlite-utils": 169
       },
       "365d": {
-        "sqlite-utils": 2132,
+        "sqlite-utils": 1878,
         "sqlite-utils --HEAD": 2
       }
     },
@@ -126,5 +127,5 @@
       }
     }
   },
-  "generated_date": "2026-11-01"
+  "generated_date": "2026-12-01"
 }

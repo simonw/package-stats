@@ -9,17 +9,17 @@
   "license": "Apache-2.0",
   "homepage": "https://docs.datasette.io/en/stable/",
   "versions": {
-    "stable": "0.65.5",
+    "stable": "0.65.6",
     "head": "HEAD",
     "bottle": true
   },
   "urls": {
     "stable": {
-      "url": "https://files.pythonhosted.org/packages/98/4a/75224122c9cc725b6dcc9466fff8a720c99a2d7b67ce866a82c52a5f2141/datasette-0.65.5.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/4f/8e/5f25ff516c606ee9dfa59c39bc1c1127ae503b557779ac7279cf1624c053/datasette-0.65.6.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
-      "checksum": "8d16ab1bf9a2753089cd3cb079045885d440f11267973e89e08e7fecf555264a"
+      "checksum": "ec3f5407d1f18b6afa773a18ad4989b77b23497cc0e1036fb37636d562b7afbc"
     },
     "head": {
       "url": "https://github.com/simonw/datasette.git",
@@ -29,7 +29,7 @@
   },
   "patches": [],
   "local_patch_checksums": {},
-  "revision": 1,
+  "revision": 0,
   "version_scheme": 0,
   "compatibility_version": null,
   "autobump": true,
@@ -39,31 +39,32 @@
     "stable": {
       "rebuild": 0,
       "root_url": "https://ghcr.io/v2/homebrew/core",
+      "manifest_sha256": "993a243fbab3aea519c23ffda7b4428fe0eebde695b04f21368415b764c8ea1e",
       "files": {
         "arm64_golden_gate": {
           "cellar": ":any",
-          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:372b056e2a789eff03381cf2220f2cf5a1f87c6d8fd5ecee8181e60ad567080a",
-          "sha256": "372b056e2a789eff03381cf2220f2cf5a1f87c6d8fd5ecee8181e60ad567080a"
+          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:3eb8243854a04a2ae360c705e090ab898a4220bea0d5b4880b3dc3325d1e76f3",
+          "sha256": "3eb8243854a04a2ae360c705e090ab898a4220bea0d5b4880b3dc3325d1e76f3"
         },
         "arm64_tahoe": {
           "cellar": ":any",
-          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:ea16d15ad0c9613adb4d26591f44ad11848d2924089970d6fdb0dfb9903b0f5e",
-          "sha256": "ea16d15ad0c9613adb4d26591f44ad11848d2924089970d6fdb0dfb9903b0f5e"
+          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:caa7773b3720456e94fe92b06ca434249c90b4fe276c1bce4cf67cb9d95fe8bd",
+          "sha256": "caa7773b3720456e94fe92b06ca434249c90b4fe276c1bce4cf67cb9d95fe8bd"
         },
         "arm64_sequoia": {
           "cellar": ":any",
-          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:d324fa35ea58fc89ec06dac6b29ae81830d1972738f8a0e3cdad4eb2c78dc974",
-          "sha256": "d324fa35ea58fc89ec06dac6b29ae81830d1972738f8a0e3cdad4eb2c78dc974"
+          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:3ed971719db450455da37c60223bbdf394782def5459581ee2b230b561ecd655",
+          "sha256": "3ed971719db450455da37c60223bbdf394782def5459581ee2b230b561ecd655"
         },
         "arm64_linux": {
           "cellar": ":any",
-          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:8592e985c6112f83d53e463847f96137ad961eb2b31f6be8a1bc8ddd8ac917de",
-          "sha256": "8592e985c6112f83d53e463847f96137ad961eb2b31f6be8a1bc8ddd8ac917de"
+          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:19fade32d90aaa9090d423851d95e363e485993a333bace58b5d943390b2267c",
+          "sha256": "19fade32d90aaa9090d423851d95e363e485993a333bace58b5d943390b2267c"
         },
         "x86_64_linux": {
           "cellar": ":any",
-          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:af755a6420204a6d7966514c0f6b5d49afa1af046aaf07617d4bc2cae81b54f6",
-          "sha256": "af755a6420204a6d7966514c0f6b5d49afa1af046aaf07617d4bc2cae81b54f6"
+          "url": "https://ghcr.io/v2/homebrew/core/datasette/blobs/sha256:518ea08143455658c4670637bd1a5cbe25425f1f61ff41650fafd5e7ec47bc37",
+          "sha256": "518ea08143455658c4670637bd1a5cbe25425f1f61ff41650fafd5e7ec47bc37"
         }
       }
     }
@@ -72,7 +73,9 @@
   "keg_only": false,
   "keg_only_reason": null,
   "options": [],
-  "build_dependencies": [],
+  "build_dependencies": [
+    "rust"
+  ],
   "dependencies": [
     "certifi",
     "libyaml",
@@ -110,10 +113,10 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "698dc10c47a6a6f666d912aff0b5f57b1a886e8b",
+  "tap_git_head": "806fe00d7debb73356a1990de8f0b438b3140f91",
   "ruby_source_path": "Formula/d/datasette.rb",
   "ruby_source_checksum": {
-    "sha256": "b00c34b04a2d8c621728ae853c922cba69623839e3875abdccf435c405bb9ff5"
+    "sha256": "3293a6f3b1a9e5601539f351a81fb548df41cd3fd9de5f78795edf78dae6c5ed"
   },
   "variations": {},
   "executables": [
@@ -127,28 +130,30 @@
   "analytics": {
     "install": {
       "30d": {
-        "datasette": 214
+        "datasette": 243,
+        "datasette --HEAD": 1
       },
       "90d": {
-        "datasette": 565,
-        "datasette --HEAD": 2
+        "datasette": 542,
+        "datasette --HEAD": 1
       },
       "365d": {
-        "datasette": 2593,
-        "datasette --HEAD": 7
+        "datasette": 2589,
+        "datasette --HEAD": 6
       }
     },
     "install_on_request": {
       "30d": {
-        "datasette": 214
+        "datasette": 243,
+        "datasette --HEAD": 1
       },
       "90d": {
-        "datasette": 565,
-        "datasette --HEAD": 2
+        "datasette": 542,
+        "datasette --HEAD": 1
       },
       "365d": {
-        "datasette": 2593,
-        "datasette --HEAD": 7
+        "datasette": 2589,
+        "datasette --HEAD": 6
       }
     },
     "build_error": {
@@ -157,5 +162,5 @@
       }
     }
   },
-  "generated_date": "2026-11-01"
+  "generated_date": "2026-12-01"
 }
