@@ -35,7 +35,18 @@ jobs:
       if: |-
         github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '41 19 * * *')
       run: |
-        packages=$(curl -s 'https://datasette.io/content.json?sql=select+group_concat(substr(nameWithOwner%2C+instr(nameWithOwner%2C+%27%2F%27)+%2B+1)%2C+%27+%27)+from+datasette_repos%0D%0Awhere+nameWithOwner+!%3D+%27simonw%2Fdatasette-app%27&_shape=arrayfirst' | jq '.[0]' -r) 
+        # Package names come from the plugin and tool lists in simonw/datasette.io
+        set -o pipefail
+        packages=$(
+          curl -sSf --fail-early \
+            https://raw.githubusercontent.com/simonw/datasette.io/main/plugin_repos.yml \
+            https://raw.githubusercontent.com/simonw/datasette.io/main/tool_repos.yml \
+            | sed -n 's/^- repo: *[^/]*\/\([^ ]*\) *$/\1/p' \
+            | grep -vx datasette-app \
+            | sort -u \
+            | tr '\n' ' '
+        )
+        echo "Packages: $packages"
         # Fetch packages-by-system for each one
         mkdir -p packages-by-system
         for package in $packages
