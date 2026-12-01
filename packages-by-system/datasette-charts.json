@@ -1,0 +1,151 @@
+{
+  "data": [
+    {
+      "category": "Darwin",
+      "date": "2026-11-23",
+      "downloads": 5
+    },
+    {
+      "category": "Darwin",
+      "date": "2026-11-24",
+      "downloads": 15
+    },
+    {
+      "category": "Darwin",
+      "date": "2026-11-25",
+      "downloads": 7
+    },
+    {
+      "category": "Darwin",
+      "date": "2026-11-26",
+      "downloads": 4
+    },
+    {
+      "category": "Darwin",
+      "date": "2026-11-27",
+      "downloads": 3
+    },
+    {
+      "category": "Darwin",
+      "date": "2026-11-28",
+      "downloads": 14
+    },
+    {
+      "category": "Darwin",
+      "date": "2026-11-29",
+      "downloads": 2
+    },
+    {
+      "category": "Darwin",
+      "date": "2026-11-30",
+      "downloads": 1
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-23",
+      "downloads": 13
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-24",
+      "downloads": 47
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-25",
+      "downloads": 9
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-26",
+      "downloads": 7
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-27",
+      "downloads": 6
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-28",
+      "downloads": 44
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-29",
+      "downloads": 8
+    },
+    {
+      "category": "Linux",
+      "date": "2026-11-30",
+      "downloads": 5
+    },
+    {
+      "category": "Windows",
+      "date": "2026-11-24",
+      "downloads": 2
+    },
+    {
+      "category": "Windows",
+      "date": "2026-11-25",
+      "downloads": 2
+    },
+    {
+      "category": "Windows",
+      "date": "2026-11-26",
+      "downloads": 2
+    },
+    {
+      "category": "Windows",
+      "date": "2026-11-27",
+      "downloads": 3
+    },
+    {
+      "category": "Windows",
+      "date": "2026-11-28",
+      "downloads": 2
+    },
+    {
+      "category": "null",
+      "date": "2026-11-23",
+      "downloads": 128
+    },
+    {
+      "category": "null",
+      "date": "2026-11-24",
+      "downloads": 387
+    },
+    {
+      "category": "null",
+      "date": "2026-11-25",
+      "downloads": 110
+    },
+    {
+      "category": "null",
+      "date": "2026-11-26",
+      "downloads": 95
+    },
+    {
+      "category": "null",
+      "date": "2026-11-27",
+      "downloads": 44
+    },
+    {
+      "category": "null",
+      "date": "2026-11-28",
+      "downloads": 206
+    },
+    {
+      "category": "null",
+      "date": "2026-11-29",
+      "downloads": 34
+    },
+    {
+      "category": "null",
+      "date": "2026-11-30",
+      "downloads": 51
+    }
+  ],
+  "package": "datasette-charts",
+  "type": "system_downloads"
+}

@@ -9,17 +9,17 @@
   "license": "Apache-2.0",
   "homepage": "https://sqlite-utils.datasette.io/",
   "versions": {
-    "stable": "4.2.1",
+    "stable": "4.2.2",
     "head": "HEAD",
     "bottle": true
   },
   "urls": {
     "stable": {
-      "url": "https://files.pythonhosted.org/packages/7e/6b/4a7b3d20c92e6c7acedc96ef620df8e1ea8f94a26a41ab788c1c08055815/sqlite_utils-4.2.1.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/ca/02/e627be6718f4fe6afc16c803d76efd2cddee47d8a929ca6ba244d8f98427/sqlite_utils-4.2.2.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
-      "checksum": "76114b6a5414714e6c70e5fa5c4781b301b590f6951b5da39c8cc60c21382ba1"
+      "checksum": "5c54dc4d77260b44e8d0ccf4461c321c40ca1451dd6b6a63398ed058722aff13"
     },
     "head": {
       "url": "https://github.com/simonw/sqlite-utils.git",
@@ -37,14 +37,14 @@
   "skip_livecheck": false,
   "bottle": {
     "stable": {
-      "rebuild": 1,
+      "rebuild": 0,
       "root_url": "https://ghcr.io/v2/homebrew/core",
-      "manifest_sha256": "30056c1265f9413c32bb8a5ef0ea3a06d89525555705991921cccddbe11b880e",
+      "manifest_sha256": "ae7e0b1c877889b52b314ea92d8ee183e5bb40a87a084a11a3d3f9f1ce5db34e",
       "files": {
         "all": {
           "cellar": ":any_skip_relocation",
-          "url": "https://ghcr.io/v2/homebrew/core/sqlite-utils/blobs/sha256:d9931088ed726a100ef580291faf84e71b80486ef8f1fb3196031800b43dd8a3",
-          "sha256": "d9931088ed726a100ef580291faf84e71b80486ef8f1fb3196031800b43dd8a3"
+          "url": "https://ghcr.io/v2/homebrew/core/sqlite-utils/blobs/sha256:8739e7e35175ef4d116240e58eda290781a9163f8f8a7c31bc931a2a1543b018",
+          "sha256": "8739e7e35175ef4d116240e58eda290781a9163f8f8a7c31bc931a2a1543b018"
         }
       }
     }
@@ -87,10 +87,10 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "806fe00d7debb73356a1990de8f0b438b3140f91",
+  "tap_git_head": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
   "ruby_source_path": "Formula/s/sqlite-utils.rb",
   "ruby_source_checksum": {
-    "sha256": "36ea461adf9aac80518e80332a03c043cc1d631b327886d61a28ac1b3d1e2e21"
+    "sha256": "3f201d3c97fcab428cc124c42d2f7a7209a3cb0d8ce043ce9afd7a1a52e642fb"
   },
   "variations": {},
   "executables": [
