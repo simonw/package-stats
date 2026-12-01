@@ -4,11 +4,14 @@ on:
   workflow_dispatch:
   push:
   schedule:
-    - cron:  '41 1,7,13 * * *'
-    - cron:  '41 19 * * *'
+    - cron:  '41 * * * *'
 
 permissions:
   contents: write
+
+concurrency:
+  group: fetch-stats
+  cancel-in-progress: false
 
 jobs:
   scheduled:
@@ -30,10 +33,9 @@ jobs:
     - name: Install Python dependencies
       run: |
         pip install -r requirements.txt
-    - name: Fetch latest PyPI stats once every 24 hours
+    - name: Fetch latest PyPI stats for the stalest 1/24 of the packages
       continue-on-error: true
-      if: |-
-        github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '41 19 * * *')
+      if: github.event_name != 'push'
       run: |
         # Package names come from the plugin and tool lists in simonw/datasette.io
         set -o pipefail
@@ -47,16 +49,10 @@ jobs:
             | tr '\n' ' '
         )
         echo "Packages: $packages"
-        # Fetch packages-by-system for each one
-        mkdir -p packages-by-system
-        for package in $packages
-        do
-          curl -s https://pypistats.org/api/packages/$package/system | jq > packages-by-system/$package.json
-          head -n 17 packages-by-system/$package.json
-          sleep 20
-        done
-        # And run the original script
-        eval "python fetch_stats.py stats.json --verbose --sleep 20 datasette sqlite-utils $packages"
+        # Each hourly run fetches the packages that were fetched longest ago
+        python fetch_stats.py stats.json --verbose --sleep 20 --batches 24 \
+          --state last_fetched.json --system-dir packages-by-system \
+          datasette sqlite-utils $packages
     - name: Fetch latest Homebrew stats
       run: |
         curl https://formulae.brew.sh/api/formula/datasette.json | jq . > homebrew-datasette.json
@@ -75,4 +71,5 @@ jobs:
         git add -A
         timestamp=$(date -u)
         git commit -m "Latest data: ${timestamp}" || exit 0
+        git pull --rebase
         git push
