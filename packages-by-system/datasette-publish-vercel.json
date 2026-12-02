@@ -347,11 +347,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-03",
-      "downloads": 52
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-04",
       "downloads": 56
     },
@@ -1251,6 +1246,11 @@
       "downloads": 20
     },
     {
+      "category": "Linux",
+      "date": "2026-12-01",
+      "downloads": 15
+    },
+    {
       "category": "Windows",
       "date": "2026-06-04",
       "downloads": 2
@@ -1314,11 +1314,6 @@
       "category": "Windows",
       "date": "2026-11-24",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-03",
-      "downloads": 3
     },
     {
       "category": "null",
@@ -1989,6 +1984,11 @@
       "category": "null",
       "date": "2026-11-30",
       "downloads": 5
+    },
+    {
+      "category": "null",
+      "date": "2026-12-01",
+      "downloads": 6
     }
   ],
   "package": "datasette-publish-vercel",
