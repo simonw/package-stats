@@ -113,7 +113,7 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "821148295aacd439daa4229e6facaefd137b2832",
+  "tap_git_head": "49e212bbaebd6b1a700cae427febe7c312f062f9",
   "ruby_source_path": "Formula/d/datasette.rb",
   "ruby_source_checksum": {
     "sha256": "3293a6f3b1a9e5601539f351a81fb548df41cd3fd9de5f78795edf78dae6c5ed"
@@ -162,5 +162,5 @@
       }
     }
   },
-  "generated_date": "2026-12-01"
+  "generated_date": "2026-12-02"
 }
