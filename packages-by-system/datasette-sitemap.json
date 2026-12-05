@@ -371,9 +371,9 @@
       "downloads": 2
     },
     {
-      "category": "Windows",
-      "date": "2026-06-06",
-      "downloads": 2
+      "category": "Linux",
+      "date": "2026-12-04",
+      "downloads": 3
     },
     {
       "category": "Windows",
@@ -394,11 +394,6 @@
       "category": "Windows",
       "date": "2026-10-22",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-06",
-      "downloads": 51
     },
     {
       "category": "null",
@@ -1274,6 +1269,11 @@
       "category": "null",
       "date": "2026-12-03",
       "downloads": 4
+    },
+    {
+      "category": "null",
+      "date": "2026-12-04",
+      "downloads": 8
     }
   ],
   "package": "datasette-sitemap",
