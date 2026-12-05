@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-06",
-      "downloads": 434
-    },
-    {
-      "category": "Darwin",
       "date": "2026-06-07",
       "downloads": 363
     },
@@ -906,9 +901,9 @@
       "downloads": 3859
     },
     {
-      "category": "Linux",
-      "date": "2026-06-06",
-      "downloads": 11660
+      "category": "Darwin",
+      "date": "2026-12-04",
+      "downloads": 2727
     },
     {
       "category": "Linux",
@@ -1811,9 +1806,9 @@
       "downloads": 28328
     },
     {
-      "category": "Windows",
-      "date": "2026-06-06",
-      "downloads": 317
+      "category": "Linux",
+      "date": "2026-12-04",
+      "downloads": 28715
     },
     {
       "category": "Windows",
@@ -2716,9 +2711,9 @@
       "downloads": 591
     },
     {
-      "category": "null",
-      "date": "2026-06-06",
-      "downloads": 184
+      "category": "Windows",
+      "date": "2026-12-04",
+      "downloads": 501
     },
     {
       "category": "null",
@@ -3621,9 +3616,9 @@
       "downloads": 187
     },
     {
-      "category": "other",
-      "date": "2026-06-06",
-      "downloads": 28
+      "category": "null",
+      "date": "2026-12-04",
+      "downloads": 296
     },
     {
       "category": "other",
@@ -4514,6 +4509,11 @@
       "category": "other",
       "date": "2026-12-03",
       "downloads": 8
+    },
+    {
+      "category": "other",
+      "date": "2026-12-04",
+      "downloads": 12
     }
   ],
   "package": "llm",
