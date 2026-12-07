@@ -97,11 +97,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-08",
-      "downloads": 25
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-09",
       "downloads": 8
     },
@@ -896,6 +891,11 @@
       "downloads": 8
     },
     {
+      "category": "Linux",
+      "date": "2026-12-06",
+      "downloads": 2
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -919,11 +919,6 @@
       "category": "Windows",
       "date": "2026-11-12",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-08",
-      "downloads": 45
     },
     {
       "category": "null",
@@ -1399,6 +1394,11 @@
       "category": "null",
       "date": "2026-12-03",
       "downloads": 2
+    },
+    {
+      "category": "null",
+      "date": "2026-12-06",
+      "downloads": 3
     }
   ],
   "package": "datasette-saved-queries",
