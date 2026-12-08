@@ -62,11 +62,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-09",
-      "downloads": 13
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-10",
       "downloads": 5
     },
@@ -644,11 +639,6 @@
       "category": "Windows",
       "date": "2026-10-02",
       "downloads": 2
-    },
-    {
-      "category": "null",
-      "date": "2026-06-09",
-      "downloads": 6
     },
     {
       "category": "null",
@@ -1354,6 +1344,11 @@
       "category": "null",
       "date": "2026-12-06",
       "downloads": 4
+    },
+    {
+      "category": "null",
+      "date": "2026-12-07",
+      "downloads": 2
     }
   ],
   "package": "datasette-auth-github",
