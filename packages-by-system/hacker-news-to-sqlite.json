@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-09",
-      "downloads": 2
-    },
-    {
-      "category": "Darwin",
       "date": "2026-08-01",
       "downloads": 2
     },
@@ -24,11 +19,6 @@
       "category": "Darwin",
       "date": "2026-10-14",
       "downloads": 1
-    },
-    {
-      "category": "Linux",
-      "date": "2026-06-09",
-      "downloads": 4
     },
     {
       "category": "Linux",
@@ -931,6 +921,11 @@
       "downloads": 1
     },
     {
+      "category": "Linux",
+      "date": "2026-12-07",
+      "downloads": 1
+    },
+    {
       "category": "Windows",
       "date": "2026-07-15",
       "downloads": 2
@@ -1328,6 +1323,11 @@
     {
       "category": "null",
       "date": "2026-12-06",
+      "downloads": 2
+    },
+    {
+      "category": "null",
+      "date": "2026-12-07",
       "downloads": 2
     }
   ],
