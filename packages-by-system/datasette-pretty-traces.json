@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-12",
-      "downloads": 2
-    },
-    {
-      "category": "Darwin",
       "date": "2026-07-01",
       "downloads": 1
     },
@@ -33,11 +28,6 @@
     {
       "category": "Darwin",
       "date": "2026-12-05",
-      "downloads": 1
-    },
-    {
-      "category": "Linux",
-      "date": "2026-06-12",
       "downloads": 1
     },
     {
@@ -682,11 +672,6 @@
     },
     {
       "category": "null",
-      "date": "2026-06-12",
-      "downloads": 20
-    },
-    {
-      "category": "null",
       "date": "2026-06-13",
       "downloads": 33
     },
@@ -1269,6 +1254,11 @@
       "category": "null",
       "date": "2026-12-09",
       "downloads": 11
+    },
+    {
+      "category": "null",
+      "date": "2026-12-10",
+      "downloads": 3
     }
   ],
   "package": "datasette-pretty-traces",
