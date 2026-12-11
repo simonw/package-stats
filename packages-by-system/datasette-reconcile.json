@@ -341,6 +341,11 @@
       "downloads": 3
     },
     {
+      "category": "Linux",
+      "date": "2026-12-10",
+      "downloads": 12
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -354,11 +359,6 @@
       "category": "Windows",
       "date": "2026-10-04",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-12",
-      "downloads": 26
     },
     {
       "category": "null",
@@ -924,6 +924,11 @@
       "category": "null",
       "date": "2026-12-09",
       "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-10",
+      "downloads": 20
     }
   ],
   "package": "datasette-reconcile",
