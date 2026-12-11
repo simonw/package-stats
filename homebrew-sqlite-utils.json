@@ -39,7 +39,7 @@
     "stable": {
       "rebuild": 0,
       "root_url": "https://ghcr.io/v2/homebrew/core",
-      "manifest_sha256": "ae7e0b1c877889b52b314ea92d8ee183e5bb40a87a084a11a3d3f9f1ce5db34e",
+      "manifest_sha256": "765da14a61eec1c444fdb24c408423cfb6dc99b3a6fc7f6a36b8623f34799088",
       "files": {
         "all": {
           "cellar": ":any_skip_relocation",
@@ -87,10 +87,10 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "9f87e6383a8d28bf0e721600203b62bc009e75cf",
+  "tap_git_head": "52c5dea94caa47f11d8edb2b012ac11d0a6aef0e",
   "ruby_source_path": "Formula/s/sqlite-utils.rb",
   "ruby_source_checksum": {
-    "sha256": "3f201d3c97fcab428cc124c42d2f7a7209a3cb0d8ce043ce9afd7a1a52e642fb"
+    "sha256": "0d9562085352dba089d01502d5afb44687d4f930f75e06c4ef8a14b3cb187d9b"
   },
   "variations": {},
   "executables": [
