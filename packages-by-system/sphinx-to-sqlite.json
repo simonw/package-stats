@@ -7,11 +7,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-12",
-      "downloads": 12
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-13",
       "downloads": 6
     },
@@ -561,14 +556,14 @@
       "downloads": 9
     },
     {
+      "category": "Linux",
+      "date": "2026-12-10",
+      "downloads": 8
+    },
+    {
       "category": "Windows",
       "date": "2026-08-22",
       "downloads": 2
-    },
-    {
-      "category": "null",
-      "date": "2026-06-12",
-      "downloads": 12
     },
     {
       "category": "null",
@@ -934,6 +929,11 @@
       "category": "null",
       "date": "2026-12-09",
       "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-10",
+      "downloads": 3
     }
   ],
   "package": "sphinx-to-sqlite",
