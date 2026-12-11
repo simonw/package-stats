@@ -7,11 +7,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-12",
-      "downloads": 6
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-13",
       "downloads": 4
     },
@@ -517,11 +512,6 @@
     },
     {
       "category": "null",
-      "date": "2026-06-12",
-      "downloads": 14
-    },
-    {
-      "category": "null",
       "date": "2026-06-13",
       "downloads": 22
     },
@@ -979,6 +969,11 @@
       "category": "null",
       "date": "2026-12-09",
       "downloads": 2
+    },
+    {
+      "category": "null",
+      "date": "2026-12-10",
+      "downloads": 1
     }
   ],
   "package": "datasette-cookies-for-magic-parameters",
