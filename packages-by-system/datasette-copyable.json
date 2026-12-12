@@ -312,11 +312,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-13",
-      "downloads": 9
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-14",
       "downloads": 7
     },
@@ -1216,6 +1211,11 @@
       "downloads": 17
     },
     {
+      "category": "Linux",
+      "date": "2026-12-11",
+      "downloads": 2
+    },
+    {
       "category": "Windows",
       "date": "2026-07-06",
       "downloads": 1
@@ -1326,9 +1326,9 @@
       "downloads": 1
     },
     {
-      "category": "null",
-      "date": "2026-06-13",
-      "downloads": 30
+      "category": "Windows",
+      "date": "2026-12-11",
+      "downloads": 1
     },
     {
       "category": "null",
@@ -1991,9 +1991,9 @@
       "downloads": 8
     },
     {
-      "category": "other",
-      "date": "2026-06-13",
-      "downloads": 1
+      "category": "null",
+      "date": "2026-12-11",
+      "downloads": 3
     }
   ],
   "package": "datasette-copyable",
