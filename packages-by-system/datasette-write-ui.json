@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-13",
-      "downloads": 4
-    },
-    {
-      "category": "Darwin",
       "date": "2026-06-18",
       "downloads": 1
     },
@@ -314,11 +309,6 @@
       "category": "Darwin",
       "date": "2026-12-08",
       "downloads": 1
-    },
-    {
-      "category": "Linux",
-      "date": "2026-06-13",
-      "downloads": 18
     },
     {
       "category": "Linux",
@@ -1221,9 +1211,9 @@
       "downloads": 15
     },
     {
-      "category": "Windows",
-      "date": "2026-06-13",
-      "downloads": 2
+      "category": "Linux",
+      "date": "2026-12-11",
+      "downloads": 19
     },
     {
       "category": "Windows",
@@ -1439,11 +1429,6 @@
       "category": "Windows",
       "date": "2026-12-08",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-13",
-      "downloads": 41
     },
     {
       "category": "null",
@@ -2026,9 +2011,9 @@
       "downloads": 24
     },
     {
-      "category": "other",
-      "date": "2026-06-13",
-      "downloads": 1
+      "category": "null",
+      "date": "2026-12-11",
+      "downloads": 3
     }
   ],
   "package": "datasette-write-ui",
