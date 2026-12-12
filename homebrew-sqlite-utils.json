@@ -9,17 +9,17 @@
   "license": "Apache-2.0",
   "homepage": "https://sqlite-utils.datasette.io/",
   "versions": {
-    "stable": "4.2.2",
+    "stable": "4.3",
     "head": "HEAD",
     "bottle": true
   },
   "urls": {
     "stable": {
-      "url": "https://files.pythonhosted.org/packages/ca/02/e627be6718f4fe6afc16c803d76efd2cddee47d8a929ca6ba244d8f98427/sqlite_utils-4.2.2.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/ee/8b/0a7883f71406b9b52183159c11de629f540c8dae8a0ce56f39fc6c7796ce/sqlite_utils-4.3.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
-      "checksum": "5c54dc4d77260b44e8d0ccf4461c321c40ca1451dd6b6a63398ed058722aff13"
+      "checksum": "2a53f1d7942c5cc7d8cc4d1cc75007d348c9741e3f86aee757f2bc095c97c92c"
     },
     "head": {
       "url": "https://github.com/simonw/sqlite-utils.git",
@@ -39,12 +39,12 @@
     "stable": {
       "rebuild": 0,
       "root_url": "https://ghcr.io/v2/homebrew/core",
-      "manifest_sha256": "765da14a61eec1c444fdb24c408423cfb6dc99b3a6fc7f6a36b8623f34799088",
+      "manifest_sha256": "d2fb833764fad450e32f4dd3bd49f745b3a4408597205d7757b778a69884cb90",
       "files": {
         "all": {
           "cellar": ":any_skip_relocation",
-          "url": "https://ghcr.io/v2/homebrew/core/sqlite-utils/blobs/sha256:8739e7e35175ef4d116240e58eda290781a9163f8f8a7c31bc931a2a1543b018",
-          "sha256": "8739e7e35175ef4d116240e58eda290781a9163f8f8a7c31bc931a2a1543b018"
+          "url": "https://ghcr.io/v2/homebrew/core/sqlite-utils/blobs/sha256:52b83bdad730673febdeea1858ce9de0fe713d0dd1c13a2c17191b5e835649d1",
+          "sha256": "52b83bdad730673febdeea1858ce9de0fe713d0dd1c13a2c17191b5e835649d1"
         }
       }
     }
@@ -87,10 +87,10 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "2bafa89b70dc22f3c7a99bf34cd5e4ebbc3f2b1e",
+  "tap_git_head": "9d00bce56da78885fd66ad36af0b1ecf0287847a",
   "ruby_source_path": "Formula/s/sqlite-utils.rb",
   "ruby_source_checksum": {
-    "sha256": "0d9562085352dba089d01502d5afb44687d4f930f75e06c4ef8a14b3cb187d9b"
+    "sha256": "4cadf11c02f603e62cd1d8d1070e8ed4f75d6f6d2f7e39fbee4bfcffcd7b2ba2"
   },
   "variations": {},
   "executables": [
