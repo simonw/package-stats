@@ -676,9 +676,9 @@
       "downloads": 1
     },
     {
-      "category": "Linux",
-      "date": "2026-06-14",
-      "downloads": 626
+      "category": "Darwin",
+      "date": "2026-12-12",
+      "downloads": 1
     },
     {
       "category": "Linux",
@@ -1581,6 +1581,11 @@
       "downloads": 204
     },
     {
+      "category": "Linux",
+      "date": "2026-12-12",
+      "downloads": 86
+    },
+    {
       "category": "Windows",
       "date": "2026-06-18",
       "downloads": 1
@@ -1624,11 +1629,6 @@
       "category": "Windows",
       "date": "2026-10-22",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-14",
-      "downloads": 2
     },
     {
       "category": "null",
@@ -2444,6 +2444,11 @@
       "category": "null",
       "date": "2026-12-11",
       "downloads": 23
+    },
+    {
+      "category": "null",
+      "date": "2026-12-12",
+      "downloads": 6
     }
   ],
   "package": "sqlite-vss",
