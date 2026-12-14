@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-15",
-      "downloads": 95
-    },
-    {
-      "category": "Darwin",
       "date": "2026-06-16",
       "downloads": 128
     },
@@ -906,9 +901,9 @@
       "downloads": 109
     },
     {
-      "category": "Linux",
-      "date": "2026-06-15",
-      "downloads": 4925
+      "category": "Darwin",
+      "date": "2026-12-13",
+      "downloads": 97
     },
     {
       "category": "Linux",
@@ -1811,9 +1806,9 @@
       "downloads": 3942
     },
     {
-      "category": "Windows",
-      "date": "2026-06-15",
-      "downloads": 93
+      "category": "Linux",
+      "date": "2026-12-13",
+      "downloads": 3642
     },
     {
       "category": "Windows",
@@ -2716,9 +2711,9 @@
       "downloads": 124
     },
     {
-      "category": "null",
-      "date": "2026-06-15",
-      "downloads": 164
+      "category": "Windows",
+      "date": "2026-12-13",
+      "downloads": 112
     },
     {
       "category": "null",
@@ -3621,6 +3616,11 @@
       "downloads": 210
     },
     {
+      "category": "null",
+      "date": "2026-12-13",
+      "downloads": 403
+    },
+    {
       "category": "other",
       "date": "2026-06-17",
       "downloads": 2
@@ -4059,6 +4059,11 @@
       "category": "other",
       "date": "2026-12-12",
       "downloads": 1
+    },
+    {
+      "category": "other",
+      "date": "2026-12-13",
+      "downloads": 4
     }
   ],
   "package": "datasette",
