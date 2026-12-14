@@ -17,11 +17,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-15",
-      "downloads": 2
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-16",
       "downloads": 4
     },
@@ -552,11 +547,6 @@
     },
     {
       "category": "null",
-      "date": "2026-06-15",
-      "downloads": 11
-    },
-    {
-      "category": "null",
       "date": "2026-06-16",
       "downloads": 1
     },
@@ -1004,6 +994,11 @@
       "category": "null",
       "date": "2026-12-11",
       "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-13",
+      "downloads": 3
     }
   ],
   "package": "datasette-chronicle",
