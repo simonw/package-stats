@@ -127,11 +127,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-16",
-      "downloads": 4
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-17",
       "downloads": 59
     },
@@ -946,6 +941,11 @@
       "downloads": 195
     },
     {
+      "category": "Linux",
+      "date": "2026-12-14",
+      "downloads": 4
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 14
@@ -968,11 +968,6 @@
     {
       "category": "Windows",
       "date": "2026-11-05",
-      "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-16",
       "downloads": 1
     },
     {
@@ -1614,6 +1609,11 @@
       "category": "null",
       "date": "2026-12-13",
       "downloads": 38
+    },
+    {
+      "category": "null",
+      "date": "2026-12-14",
+      "downloads": 5
     }
   ],
   "package": "datasette-enrichments",
