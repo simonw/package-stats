@@ -57,11 +57,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-17",
-      "downloads": 2
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-19",
       "downloads": 2
     },
@@ -279,11 +274,6 @@
       "category": "Windows",
       "date": "2026-11-25",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-17",
-      "downloads": 43
     },
     {
       "category": "null",
@@ -769,6 +759,11 @@
       "category": "null",
       "date": "2026-12-14",
       "downloads": 3
+    },
+    {
+      "category": "null",
+      "date": "2026-12-15",
+      "downloads": 15
     }
   ],
   "package": "datasette-nteract-data-explorer",
