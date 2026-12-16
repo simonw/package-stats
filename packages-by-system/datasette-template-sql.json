@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-17",
-      "downloads": 2
-    },
-    {
-      "category": "Darwin",
       "date": "2026-06-18",
       "downloads": 2
     },
@@ -451,9 +446,9 @@
       "downloads": 1
     },
     {
-      "category": "Linux",
-      "date": "2026-06-17",
-      "downloads": 264
+      "category": "Darwin",
+      "date": "2026-12-15",
+      "downloads": 2
     },
     {
       "category": "Linux",
@@ -1356,6 +1351,11 @@
       "downloads": 16
     },
     {
+      "category": "Linux",
+      "date": "2026-12-15",
+      "downloads": 46
+    },
+    {
       "category": "Windows",
       "date": "2026-06-25",
       "downloads": 4
@@ -1509,11 +1509,6 @@
       "category": "Windows",
       "date": "2026-12-11",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-17",
-      "downloads": 34
     },
     {
       "category": "null",
@@ -2109,6 +2104,11 @@
       "category": "null",
       "date": "2026-12-14",
       "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-15",
+      "downloads": 8
     }
   ],
   "package": "datasette-template-sql",
