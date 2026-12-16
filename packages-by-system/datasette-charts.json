@@ -206,6 +206,11 @@
       "downloads": 81
     },
     {
+      "category": "Linux",
+      "date": "2026-12-15",
+      "downloads": 102
+    },
+    {
       "category": "Windows",
       "date": "2026-11-24",
       "downloads": 2
@@ -263,6 +268,11 @@
     {
       "category": "Windows",
       "date": "2026-12-10",
+      "downloads": 1
+    },
+    {
+      "category": "Windows",
+      "date": "2026-12-15",
       "downloads": 1
     },
     {
@@ -374,6 +384,11 @@
       "category": "null",
       "date": "2026-12-14",
       "downloads": 5
+    },
+    {
+      "category": "null",
+      "date": "2026-12-15",
+      "downloads": 11
     }
   ],
   "package": "datasette-charts",
