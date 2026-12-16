@@ -52,11 +52,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-17",
-      "downloads": 57
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-18",
       "downloads": 2
     },
@@ -496,6 +491,11 @@
       "downloads": 4
     },
     {
+      "category": "Linux",
+      "date": "2026-12-15",
+      "downloads": 1
+    },
+    {
       "category": "Windows",
       "date": "2026-06-24",
       "downloads": 2
@@ -504,11 +504,6 @@
       "category": "Windows",
       "date": "2026-09-14",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-17",
-      "downloads": 25
     },
     {
       "category": "null",
@@ -1089,6 +1084,11 @@
       "category": "null",
       "date": "2026-12-14",
       "downloads": 3
+    },
+    {
+      "category": "null",
+      "date": "2026-12-15",
+      "downloads": 32
     }
   ],
   "package": "twitter-to-sqlite",
