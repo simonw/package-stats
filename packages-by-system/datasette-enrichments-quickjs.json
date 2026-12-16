@@ -17,11 +17,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-17",
-      "downloads": 5
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-18",
       "downloads": 7
     },
@@ -847,11 +842,6 @@
     },
     {
       "category": "null",
-      "date": "2026-06-17",
-      "downloads": 38
-    },
-    {
-      "category": "null",
       "date": "2026-06-18",
       "downloads": 17
     },
@@ -1459,6 +1449,11 @@
       "category": "null",
       "date": "2026-12-14",
       "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-15",
+      "downloads": 6
     }
   ],
   "package": "datasette-enrichments-quickjs",
