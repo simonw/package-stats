@@ -87,7 +87,7 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "f43c7bded9e9907ef0c73e40db6c48be7e57b3ad",
+  "tap_git_head": "33ba7dca22633f7f902cbb43f7b010862f0b8c7e",
   "ruby_source_path": "Formula/s/sqlite-utils.rb",
   "ruby_source_checksum": {
     "sha256": "67f1f8928cc5a6ffbab062cc18a49b231cd6edd089bf744fc5891174ddb96d66"
@@ -127,5 +127,5 @@
       }
     }
   },
-  "generated_date": "2026-12-17"
+  "generated_date": "2026-12-18"
 }
