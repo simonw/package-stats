@@ -87,7 +87,7 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "33ba7dca22633f7f902cbb43f7b010862f0b8c7e",
+  "tap_git_head": "fe905a76504da6b4bc8b3af2a1dbee4c32eb5ea0",
   "ruby_source_path": "Formula/s/sqlite-utils.rb",
   "ruby_source_checksum": {
     "sha256": "67f1f8928cc5a6ffbab062cc18a49b231cd6edd089bf744fc5891174ddb96d66"
@@ -99,25 +99,25 @@
   "analytics": {
     "install": {
       "30d": {
-        "sqlite-utils": 557
+        "sqlite-utils": 610
       },
       "90d": {
-        "sqlite-utils": 699
+        "sqlite-utils": 753
       },
       "365d": {
-        "sqlite-utils": 2274,
+        "sqlite-utils": 2320,
         "sqlite-utils --HEAD": 1
       }
     },
     "install_on_request": {
       "30d": {
-        "sqlite-utils": 557
+        "sqlite-utils": 610
       },
       "90d": {
-        "sqlite-utils": 698
+        "sqlite-utils": 752
       },
       "365d": {
-        "sqlite-utils": 2271,
+        "sqlite-utils": 2317,
         "sqlite-utils --HEAD": 1
       }
     },
