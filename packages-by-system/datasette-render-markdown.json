@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-20",
-      "downloads": 2
-    },
-    {
-      "category": "Darwin",
       "date": "2026-06-22",
       "downloads": 11
     },
@@ -841,9 +836,9 @@
       "downloads": 4
     },
     {
-      "category": "Linux",
-      "date": "2026-06-20",
-      "downloads": 198
+      "category": "Darwin",
+      "date": "2026-12-18",
+      "downloads": 1
     },
     {
       "category": "Linux",
@@ -1746,6 +1741,11 @@
       "downloads": 491
     },
     {
+      "category": "Linux",
+      "date": "2026-12-18",
+      "downloads": 267
+    },
+    {
       "category": "Windows",
       "date": "2026-06-23",
       "downloads": 3
@@ -2343,11 +2343,6 @@
     {
       "category": "Windows",
       "date": "2026-12-17",
-      "downloads": 5
-    },
-    {
-      "category": "null",
-      "date": "2026-06-20",
       "downloads": 5
     },
     {
@@ -2984,6 +2979,11 @@
       "category": "null",
       "date": "2026-12-17",
       "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-18",
+      "downloads": 5
     }
   ],
   "package": "datasette-render-markdown",
