@@ -12,11 +12,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-20",
-      "downloads": 36
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-21",
       "downloads": 93
     },
@@ -811,6 +806,11 @@
       "downloads": 1
     },
     {
+      "category": "Linux",
+      "date": "2026-12-18",
+      "downloads": 1
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -824,11 +824,6 @@
       "category": "Windows",
       "date": "2026-08-28",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-20",
-      "downloads": 3
     },
     {
       "category": "null",
@@ -1434,6 +1429,11 @@
       "category": "null",
       "date": "2026-12-16",
       "downloads": 5
+    },
+    {
+      "category": "null",
+      "date": "2026-12-18",
+      "downloads": 3
     }
   ],
   "package": "datasette-enrichments-quickjs",
