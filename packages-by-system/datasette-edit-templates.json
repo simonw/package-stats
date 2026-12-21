@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-22",
-      "downloads": 1
-    },
-    {
-      "category": "Darwin",
       "date": "2026-07-04",
       "downloads": 1
     },
@@ -59,11 +54,6 @@
       "category": "Darwin",
       "date": "2026-10-21",
       "downloads": 1
-    },
-    {
-      "category": "Linux",
-      "date": "2026-06-22",
-      "downloads": 67
     },
     {
       "category": "Linux",
@@ -381,6 +371,11 @@
       "downloads": 2
     },
     {
+      "category": "Linux",
+      "date": "2026-12-20",
+      "downloads": 1
+    },
+    {
       "category": "Windows",
       "date": "2026-06-23",
       "downloads": 2
@@ -394,11 +389,6 @@
       "category": "Windows",
       "date": "2026-07-12",
       "downloads": 2
-    },
-    {
-      "category": "null",
-      "date": "2026-06-22",
-      "downloads": 4
     },
     {
       "category": "null",
@@ -909,6 +899,11 @@
       "category": "null",
       "date": "2026-12-19",
       "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-20",
+      "downloads": 2
     }
   ],
   "package": "datasette-edit-templates",
