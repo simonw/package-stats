@@ -262,11 +262,6 @@
     },
     {
       "category": "null",
-      "date": "2026-06-23",
-      "downloads": 9
-    },
-    {
-      "category": "null",
       "date": "2026-06-24",
       "downloads": 7
     },
@@ -674,6 +669,11 @@
       "category": "null",
       "date": "2026-12-18",
       "downloads": 5
+    },
+    {
+      "category": "null",
+      "date": "2026-12-21",
+      "downloads": 8
     }
   ],
   "package": "datasette-permissions-sql",
