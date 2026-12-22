@@ -232,11 +232,6 @@
     },
     {
       "category": "null",
-      "date": "2026-06-23",
-      "downloads": 7
-    },
-    {
-      "category": "null",
       "date": "2026-06-24",
       "downloads": 23
     },
@@ -884,6 +879,11 @@
       "category": "null",
       "date": "2026-12-20",
       "downloads": 11
+    },
+    {
+      "category": "null",
+      "date": "2026-12-21",
+      "downloads": 15
     }
   ],
   "package": "datasette-enrichments-gpt",
