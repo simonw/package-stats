@@ -416,9 +416,9 @@
       "downloads": 4
     },
     {
-      "category": "Linux",
-      "date": "2026-06-24",
-      "downloads": 625
+      "category": "Darwin",
+      "date": "2026-12-22",
+      "downloads": 1
     },
     {
       "category": "Linux",
@@ -1321,6 +1321,11 @@
       "downloads": 1035
     },
     {
+      "category": "Linux",
+      "date": "2026-12-22",
+      "downloads": 927
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -1434,11 +1439,6 @@
       "category": "Windows",
       "date": "2026-12-15",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-24",
-      "downloads": 2
     },
     {
       "category": "null",
@@ -2214,6 +2214,11 @@
       "category": "null",
       "date": "2026-12-21",
       "downloads": 28
+    },
+    {
+      "category": "null",
+      "date": "2026-12-22",
+      "downloads": 40
     }
   ],
   "package": "django-sql-dashboard",
