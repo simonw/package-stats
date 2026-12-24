@@ -152,11 +152,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-25",
-      "downloads": 58
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-26",
       "downloads": 60
     },
@@ -1054,6 +1049,11 @@
       "category": "Linux",
       "date": "2026-12-22",
       "downloads": 549
+    },
+    {
+      "category": "Linux",
+      "date": "2026-12-23",
+      "downloads": 113
     },
     {
       "category": "Windows",
@@ -2039,6 +2039,11 @@
       "category": "null",
       "date": "2026-12-22",
       "downloads": 20
+    },
+    {
+      "category": "null",
+      "date": "2026-12-23",
+      "downloads": 4
     }
   ],
   "package": "sqlite-regex",
