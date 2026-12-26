@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-27",
-      "downloads": 7
-    },
-    {
-      "category": "Darwin",
       "date": "2026-06-28",
       "downloads": 3
     },
@@ -896,9 +891,9 @@
       "downloads": 5
     },
     {
-      "category": "Linux",
-      "date": "2026-06-27",
-      "downloads": 117
+      "category": "Darwin",
+      "date": "2026-12-25",
+      "downloads": 5
     },
     {
       "category": "Linux",
@@ -1801,9 +1796,9 @@
       "downloads": 175
     },
     {
-      "category": "Windows",
-      "date": "2026-06-27",
-      "downloads": 3
+      "category": "Linux",
+      "date": "2026-12-25",
+      "downloads": 99
     },
     {
       "category": "Windows",
@@ -2546,9 +2541,9 @@
       "downloads": 2
     },
     {
-      "category": "null",
-      "date": "2026-06-27",
-      "downloads": 27
+      "category": "Windows",
+      "date": "2026-12-25",
+      "downloads": 1
     },
     {
       "category": "null",
@@ -3169,6 +3164,11 @@
       "category": "other",
       "date": "2026-12-24",
       "downloads": 2
+    },
+    {
+      "category": "other",
+      "date": "2026-12-25",
+      "downloads": 1
     }
   ],
   "package": "datasette-leaflet",
