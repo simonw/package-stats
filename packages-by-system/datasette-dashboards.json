@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-27",
-      "downloads": 4
-    },
-    {
-      "category": "Darwin",
       "date": "2026-06-29",
       "downloads": 2
     },
@@ -816,9 +811,9 @@
       "downloads": 2
     },
     {
-      "category": "Linux",
-      "date": "2026-06-27",
-      "downloads": 36
+      "category": "Darwin",
+      "date": "2026-12-25",
+      "downloads": 5
     },
     {
       "category": "Linux",
@@ -1721,6 +1716,11 @@
       "downloads": 72
     },
     {
+      "category": "Linux",
+      "date": "2026-12-25",
+      "downloads": 53
+    },
+    {
       "category": "Windows",
       "date": "2026-06-28",
       "downloads": 2
@@ -2276,9 +2276,9 @@
       "downloads": 2
     },
     {
-      "category": "null",
-      "date": "2026-06-27",
-      "downloads": 26
+      "category": "Windows",
+      "date": "2026-12-25",
+      "downloads": 1
     },
     {
       "category": "null",
@@ -3041,6 +3041,11 @@
       "downloads": 79
     },
     {
+      "category": "null",
+      "date": "2026-12-25",
+      "downloads": 1
+    },
+    {
       "category": "other",
       "date": "2026-12-21",
       "downloads": 1
@@ -3048,6 +3053,11 @@
     {
       "category": "other",
       "date": "2026-12-24",
+      "downloads": 1
+    },
+    {
+      "category": "other",
+      "date": "2026-12-25",
       "downloads": 1
     }
   ],
