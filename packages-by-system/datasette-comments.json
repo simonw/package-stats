@@ -131,13 +131,8 @@
       "downloads": 3
     },
     {
-      "category": "Linux",
-      "date": "2026-06-26",
-      "downloads": 1
-    },
-    {
-      "category": "Linux",
-      "date": "2026-06-27",
+      "category": "Darwin",
+      "date": "2026-12-25",
       "downloads": 1
     },
     {
@@ -1031,6 +1026,16 @@
       "downloads": 7
     },
     {
+      "category": "Linux",
+      "date": "2026-12-24",
+      "downloads": 6
+    },
+    {
+      "category": "Linux",
+      "date": "2026-12-25",
+      "downloads": 7
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -1049,11 +1054,6 @@
       "category": "Windows",
       "date": "2026-10-04",
       "downloads": 2
-    },
-    {
-      "category": "null",
-      "date": "2026-06-27",
-      "downloads": 24
     },
     {
       "category": "null",
@@ -1664,6 +1664,16 @@
       "category": "null",
       "date": "2026-12-23",
       "downloads": 3
+    },
+    {
+      "category": "null",
+      "date": "2026-12-24",
+      "downloads": 4
+    },
+    {
+      "category": "null",
+      "date": "2026-12-25",
+      "downloads": 10
     }
   ],
   "package": "datasette-comments",
