@@ -12,11 +12,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-28",
-      "downloads": 2
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-29",
       "downloads": 3
     },
@@ -448,11 +443,6 @@
     {
       "category": "Windows",
       "date": "2026-10-22",
-      "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-28",
       "downloads": 1
     },
     {
@@ -1174,6 +1164,11 @@
       "category": "null",
       "date": "2026-12-25",
       "downloads": 22
+    },
+    {
+      "category": "null",
+      "date": "2026-12-26",
+      "downloads": 34
     }
   ],
   "package": "datasette-openai",
