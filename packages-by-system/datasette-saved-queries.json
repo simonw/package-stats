@@ -92,11 +92,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-28",
-      "downloads": 4
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-29",
       "downloads": 2
     },
@@ -872,11 +867,6 @@
     },
     {
       "category": "null",
-      "date": "2026-06-28",
-      "downloads": 2
-    },
-    {
-      "category": "null",
       "date": "2026-06-29",
       "downloads": 2
     },
@@ -1324,6 +1314,11 @@
       "category": "null",
       "date": "2026-12-24",
       "downloads": 6
+    },
+    {
+      "category": "null",
+      "date": "2026-12-26",
+      "downloads": 1
     }
   ],
   "package": "datasette-saved-queries",
