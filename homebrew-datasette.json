@@ -113,7 +113,7 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "6a52e12518debdeff44e45b9a589c0e4f845b8d4",
+  "tap_git_head": "9ffe62659b93e48455dfdb2697a77ab9a3b90100",
   "ruby_source_path": "Formula/d/datasette.rb",
   "ruby_source_checksum": {
     "sha256": "ecc90485bea3bdfd787cbff7d2f2046b2422abdaa248a1139b1b682ed1ce4ad6"
@@ -130,27 +130,27 @@
   "analytics": {
     "install": {
       "30d": {
-        "datasette": 375
+        "datasette": 384
       },
       "90d": {
-        "datasette": 838,
+        "datasette": 842,
         "datasette --HEAD": 1
       },
       "365d": {
-        "datasette": 2859,
+        "datasette": 2869,
         "datasette --HEAD": 6
       }
     },
     "install_on_request": {
       "30d": {
-        "datasette": 375
+        "datasette": 384
       },
       "90d": {
-        "datasette": 838,
+        "datasette": 842,
         "datasette --HEAD": 1
       },
       "365d": {
-        "datasette": 2859,
+        "datasette": 2869,
         "datasette --HEAD": 6
       }
     },
