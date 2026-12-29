@@ -7,11 +7,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-30",
-      "downloads": 2
-    },
-    {
-      "category": "Linux",
       "date": "2026-07-06",
       "downloads": 2
     },
@@ -116,6 +111,11 @@
       "downloads": 1
     },
     {
+      "category": "Linux",
+      "date": "2026-12-28",
+      "downloads": 1
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -129,11 +129,6 @@
       "category": "Windows",
       "date": "2026-10-28",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-30",
-      "downloads": 18
     },
     {
       "category": "null",
@@ -639,6 +634,11 @@
       "category": "null",
       "date": "2026-12-27",
       "downloads": 2
+    },
+    {
+      "category": "null",
+      "date": "2026-12-28",
+      "downloads": 1
     }
   ],
   "package": "datasette-schema-versions",
