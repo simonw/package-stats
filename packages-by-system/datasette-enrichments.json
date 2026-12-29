@@ -151,14 +151,9 @@
       "downloads": 2
     },
     {
-      "category": "Linux",
-      "date": "2026-06-29",
-      "downloads": 17
-    },
-    {
-      "category": "Linux",
-      "date": "2026-06-30",
-      "downloads": 14
+      "category": "Darwin",
+      "date": "2026-12-27",
+      "downloads": 4
     },
     {
       "category": "Linux",
@@ -966,6 +961,16 @@
       "downloads": 5
     },
     {
+      "category": "Linux",
+      "date": "2026-12-27",
+      "downloads": 1
+    },
+    {
+      "category": "Linux",
+      "date": "2026-12-28",
+      "downloads": 40
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 14
@@ -1014,16 +1019,6 @@
       "category": "Windows",
       "date": "2026-12-24",
       "downloads": 2
-    },
-    {
-      "category": "null",
-      "date": "2026-06-29",
-      "downloads": 2
-    },
-    {
-      "category": "null",
-      "date": "2026-06-30",
-      "downloads": 14
     },
     {
       "category": "null",
@@ -1654,6 +1649,16 @@
       "category": "null",
       "date": "2026-12-25",
       "downloads": 21
+    },
+    {
+      "category": "null",
+      "date": "2026-12-27",
+      "downloads": 1
+    },
+    {
+      "category": "null",
+      "date": "2026-12-28",
+      "downloads": 2
     }
   ],
   "package": "datasette-enrichments",
