@@ -2,16 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-06-29",
-      "downloads": 1
-    },
-    {
-      "category": "Darwin",
-      "date": "2026-06-30",
-      "downloads": 1
-    },
-    {
-      "category": "Darwin",
       "date": "2026-07-01",
       "downloads": 1
     },
@@ -461,14 +451,14 @@
       "downloads": 3
     },
     {
-      "category": "Linux",
-      "date": "2026-06-29",
-      "downloads": 12
+      "category": "Darwin",
+      "date": "2026-12-27",
+      "downloads": 1
     },
     {
-      "category": "Linux",
-      "date": "2026-06-30",
-      "downloads": 13
+      "category": "Darwin",
+      "date": "2026-12-28",
+      "downloads": 1
     },
     {
       "category": "Linux",
@@ -996,6 +986,11 @@
       "downloads": 1
     },
     {
+      "category": "Linux",
+      "date": "2026-12-28",
+      "downloads": 17
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -1029,16 +1024,6 @@
       "category": "Windows",
       "date": "2026-12-08",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-06-29",
-      "downloads": 2
-    },
-    {
-      "category": "null",
-      "date": "2026-06-30",
-      "downloads": 13
     },
     {
       "category": "null",
@@ -1629,6 +1614,16 @@
       "category": "null",
       "date": "2026-12-25",
       "downloads": 15
+    },
+    {
+      "category": "null",
+      "date": "2026-12-27",
+      "downloads": 3
+    },
+    {
+      "category": "null",
+      "date": "2026-12-28",
+      "downloads": 2
     }
   ],
   "package": "datasette-configure-fts",
