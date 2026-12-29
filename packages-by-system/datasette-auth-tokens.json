@@ -337,11 +337,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-06-29",
-      "downloads": 36
-    },
-    {
-      "category": "Linux",
       "date": "2026-06-30",
       "downloads": 27
     },
@@ -1241,6 +1236,11 @@
       "downloads": 8
     },
     {
+      "category": "Linux",
+      "date": "2026-12-27",
+      "downloads": 38
+    },
+    {
       "category": "Windows",
       "date": "2026-07-01",
       "downloads": 2
@@ -1356,9 +1356,9 @@
       "downloads": 1
     },
     {
-      "category": "null",
-      "date": "2026-06-29",
-      "downloads": 3
+      "category": "Windows",
+      "date": "2026-12-27",
+      "downloads": 1
     },
     {
       "category": "null",
@@ -2099,6 +2099,11 @@
       "category": "null",
       "date": "2026-12-25",
       "downloads": 21
+    },
+    {
+      "category": "null",
+      "date": "2026-12-27",
+      "downloads": 2
     }
   ],
   "package": "datasette-auth-tokens",
