@@ -821,6 +821,11 @@
       "downloads": 6
     },
     {
+      "category": "Darwin",
+      "date": "2026-12-29",
+      "downloads": 7
+    },
+    {
       "category": "Linux",
       "date": "2026-07-01",
       "downloads": 148
@@ -1726,6 +1731,11 @@
       "downloads": 75
     },
     {
+      "category": "Linux",
+      "date": "2026-12-29",
+      "downloads": 86
+    },
+    {
       "category": "Windows",
       "date": "2026-07-03",
       "downloads": 2
@@ -2289,6 +2299,11 @@
       "category": "Windows",
       "date": "2026-12-28",
       "downloads": 1
+    },
+    {
+      "category": "Windows",
+      "date": "2026-12-29",
+      "downloads": 2
     },
     {
       "category": "null",
@@ -3046,6 +3061,11 @@
       "downloads": 2
     },
     {
+      "category": "null",
+      "date": "2026-12-29",
+      "downloads": 22
+    },
+    {
       "category": "other",
       "date": "2026-12-21",
       "downloads": 1
@@ -3059,6 +3079,11 @@
       "category": "other",
       "date": "2026-12-25",
       "downloads": 1
+    },
+    {
+      "category": "other",
+      "date": "2026-12-29",
+      "downloads": 2
     }
   ],
   "package": "datasette-dashboards",
