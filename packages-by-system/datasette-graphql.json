@@ -207,11 +207,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-07-02",
-      "downloads": 23
-    },
-    {
-      "category": "Linux",
       "date": "2026-07-03",
       "downloads": 31
     },
@@ -1111,9 +1106,9 @@
       "downloads": 44
     },
     {
-      "category": "Windows",
-      "date": "2026-07-02",
-      "downloads": 2
+      "category": "Linux",
+      "date": "2026-12-30",
+      "downloads": 39
     },
     {
       "category": "Windows",
@@ -1599,11 +1594,6 @@
       "category": "Windows",
       "date": "2026-12-29",
       "downloads": 1
-    },
-    {
-      "category": "null",
-      "date": "2026-07-02",
-      "downloads": 12
     },
     {
       "category": "null",
@@ -2424,6 +2414,11 @@
       "category": "null",
       "date": "2026-12-29",
       "downloads": 45
+    },
+    {
+      "category": "null",
+      "date": "2026-12-30",
+      "downloads": 15
     }
   ],
   "package": "datasette-graphql",
