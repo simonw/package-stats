@@ -126,6 +126,11 @@
       "downloads": 1
     },
     {
+      "category": "Darwin",
+      "date": "2026-12-31",
+      "downloads": 1
+    },
+    {
       "category": "Linux",
       "date": "2026-11-23",
       "downloads": 13
@@ -311,6 +316,11 @@
       "downloads": 3
     },
     {
+      "category": "Linux",
+      "date": "2026-12-31",
+      "downloads": 13
+    },
+    {
       "category": "Windows",
       "date": "2026-11-24",
       "downloads": 2
@@ -399,6 +409,11 @@
       "category": "Windows",
       "date": "2026-12-30",
       "downloads": 2
+    },
+    {
+      "category": "Windows",
+      "date": "2026-12-31",
+      "downloads": 1
     },
     {
       "category": "null",
@@ -584,6 +599,11 @@
       "category": "null",
       "date": "2026-12-30",
       "downloads": 4
+    },
+    {
+      "category": "null",
+      "date": "2026-12-31",
+      "downloads": 8
     }
   ],
   "package": "datasette-charts",
