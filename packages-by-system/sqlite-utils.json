@@ -2,11 +2,6 @@
   "data": [
     {
       "category": "Darwin",
-      "date": "2026-07-03",
-      "downloads": 830
-    },
-    {
-      "category": "Darwin",
       "date": "2026-07-04",
       "downloads": 654
     },
@@ -906,9 +901,9 @@
       "downloads": 1711
     },
     {
-      "category": "Linux",
-      "date": "2026-07-03",
-      "downloads": 32554
+      "category": "Darwin",
+      "date": "2026-12-31",
+      "downloads": 1490
     },
     {
       "category": "Linux",
@@ -1811,9 +1806,9 @@
       "downloads": 36080
     },
     {
-      "category": "Windows",
-      "date": "2026-07-03",
-      "downloads": 1041
+      "category": "Linux",
+      "date": "2026-12-31",
+      "downloads": 37499
     },
     {
       "category": "Windows",
@@ -2716,9 +2711,9 @@
       "downloads": 725
     },
     {
-      "category": "null",
-      "date": "2026-07-03",
-      "downloads": 291
+      "category": "Windows",
+      "date": "2026-12-31",
+      "downloads": 528
     },
     {
       "category": "null",
@@ -3621,9 +3616,9 @@
       "downloads": 372
     },
     {
-      "category": "other",
-      "date": "2026-07-03",
-      "downloads": 23
+      "category": "null",
+      "date": "2026-12-31",
+      "downloads": 369
     },
     {
       "category": "other",
@@ -4524,6 +4519,11 @@
       "category": "other",
       "date": "2026-12-30",
       "downloads": 5
+    },
+    {
+      "category": "other",
+      "date": "2026-12-31",
+      "downloads": 4
     }
   ],
   "package": "sqlite-utils",
