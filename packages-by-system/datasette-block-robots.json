@@ -307,11 +307,6 @@
     },
     {
       "category": "Linux",
-      "date": "2026-07-03",
-      "downloads": 51
-    },
-    {
-      "category": "Linux",
       "date": "2026-07-04",
       "downloads": 62
     },
@@ -1211,6 +1206,11 @@
       "downloads": 53
     },
     {
+      "category": "Linux",
+      "date": "2026-12-31",
+      "downloads": 59
+    },
+    {
       "category": "Windows",
       "date": "2026-07-08",
       "downloads": 2
@@ -1269,6 +1269,11 @@
       "category": "Windows",
       "date": "2026-12-11",
       "downloads": 1
+    },
+    {
+      "category": "Windows",
+      "date": "2026-12-31",
+      "downloads": 3
     },
     {
       "category": "null",
@@ -1899,6 +1904,11 @@
       "category": "null",
       "date": "2026-12-28",
       "downloads": 2
+    },
+    {
+      "category": "null",
+      "date": "2026-12-31",
+      "downloads": 4
     }
   ],
   "package": "datasette-block-robots",
