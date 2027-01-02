@@ -99,25 +99,25 @@
   "analytics": {
     "install": {
       "30d": {
-        "sqlite-utils": 825
+        "sqlite-utils": 800
       },
       "90d": {
-        "sqlite-utils": 1022
+        "sqlite-utils": 1027
       },
       "365d": {
-        "sqlite-utils": 2567,
+        "sqlite-utils": 2575,
         "sqlite-utils --HEAD": 1
       }
     },
     "install_on_request": {
       "30d": {
-        "sqlite-utils": 825
+        "sqlite-utils": 799
       },
       "90d": {
-        "sqlite-utils": 1021
+        "sqlite-utils": 1025
       },
       "365d": {
-        "sqlite-utils": 2564,
+        "sqlite-utils": 2571,
         "sqlite-utils --HEAD": 1
       }
     },

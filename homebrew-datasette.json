@@ -130,33 +130,33 @@
   "analytics": {
     "install": {
       "30d": {
-        "datasette": 413
+        "datasette": 422
       },
       "90d": {
-        "datasette": 869,
+        "datasette": 881,
         "datasette --HEAD": 1
       },
       "365d": {
-        "datasette": 2905,
+        "datasette": 2921,
         "datasette --HEAD": 6
       }
     },
     "install_on_request": {
       "30d": {
-        "datasette": 413
+        "datasette": 422
       },
       "90d": {
-        "datasette": 869,
+        "datasette": 881,
         "datasette --HEAD": 1
       },
       "365d": {
-        "datasette": 2905,
+        "datasette": 2921,
         "datasette --HEAD": 6
       }
     },
     "build_error": {
       "30d": {
-        "datasette": 4
+        "datasette": 3
       }
     }
   },
